@@ -58,17 +58,15 @@ The site is generated from plots in the `Examples.ipynb` Python 3, Jupyter noteb
 
 **Quick Start:**
 ```bash
-# Set up development environment (installs Python & R dependencies)
+# Set up the development environment (Python dependencies, Chrome, and R packages)
 make dev_environment
+```
 
-# Or manually:
-# 1. Install uv
-curl -LsSf https://astral.sh/uv/install.sh | sh
+The equivalent manual setup, after installing uv and R, is:
 
-# 2. Install Python dependencies
-uv pip install -r requirements.txt
-
-# 3. Install R packages
+```bash
+uv sync
+uv run kaleido_get_chrome
 ./setup_r.sh
 ```
 
