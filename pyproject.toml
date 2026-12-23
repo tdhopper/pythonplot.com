@@ -8,7 +8,7 @@ requires-python = ">=3.11"
 dependencies = [
     # Core Jupyter/IPython
     "ipython>=9.19.1",
-    "notebook>=7.6.6",
+    "notebook>=7.7.0",
     "jupyter>=1.0",
 
     # Data manipulation
@@ -47,7 +47,7 @@ dependencies = [
     "simplegeneric>=0.8",
 
     # Cloud (if needed for deployment)
-    "boto3>=1.44.23",
+    "boto3>=1.45.5",
 
     # Testing
     "pytest>=9.2.0",
